@@ -1,0 +1,34 @@
+# Einheitliche Konfiguration.
+# Positionen und Geschwindigkeiten fuer SSL-Vision und das Weltmodell:
+# mm und mm/s; Winkel in rad.
+
+FELD_LAENGE_FALLBACK_MM = 9000.0
+FELD_BREITE_FALLBACK_MM = 6000.0
+TOR_BREITE_FALLBACK_MM = 1000.0
+SICHERHEITSABSTAND_MM = 200.0
+
+TEAM_GELB = True
+ROBOTER_ID = 0
+
+VM_IP = "127.0.0.1"
+VISION_MULTICAST_IP = "224.5.23.2"
+VISION_PORT = 10020
+COMMAND_PORT = 20011
+
+VISION_TIMEOUT_S = 0.2
+CONFIDENCE_SCHWELLWERT = 0.5
+GEOMETRIE_PAKET_MIN_BYTES = 1000
+ANZAHL_KAMERAS = 4
+
+# Gemessene Standardabweichungen der SSL-Vision-Kamera
+KAMERA_SIGMA_POS_MM = 0.5
+KAMERA_SIGMA_PHI_GRAD = 0.12
+
+# Debug- und GUI-Uebertragung
+DEBUG = False
+GUI_SENDEN = False
+GUI_IP = "127.0.0.1"
+GUI_PORT = 10006
+GUI_SENDERATE_HZ = 30.0
+DEBUG_LOGDATEI = False
+DEBUG_LOGDATEI_PFAD = "gui_debug.csv"
